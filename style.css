@@ -1,0 +1,133 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+body {
+    background: #0f172a;
+    color: #e2e8f0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN CONTAINER */
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+/* TITLE */
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #38bdf8;
+}
+
+/* FORM */
+#search-form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* INPUT */
+#username {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+/* BUTTON */
+#search-btn {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#search-btn:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* PROFILE CARD */
+.profile-container {
+    margin-top: 20px;
+}
+
+.profile {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.profile:hover {
+    transform: translateY(-5px);
+}
+
+/* AVATAR */
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+.profile h2 {
+    margin-bottom: 5px;
+    color: #38bdf8;
+}
+
+.profile p {
+    margin: 5px 0;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* LINK */
+.profile a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.profile a:hover {
+    background: #0ea5e9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    #search-form {
+        flex-direction: column;
+    }
+
+    #search-btn {
+        width: 100%;
+    }
+}
